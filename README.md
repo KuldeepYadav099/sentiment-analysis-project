@@ -351,10 +351,3 @@ Kuldeep Yadav
 This project is intended for educational and learning purposes.
 
 ---
-
-If you want, I can also make one final version that is even more polished for a college submission or portfolio by adding:
-- a detailed abstract
-- a problem statement
-- methodology section
-- result interpretation section
-- project conclusion
